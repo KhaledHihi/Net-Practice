@@ -34,7 +34,7 @@ Key objectives include:
 3. Fill in the missing IP addresses, subnet masks, and routing information
 4. Click "Check" to verify your configuration
 5. Once successful, click "Get my config" to export the configuration file
-6. Save the exported JSON file with the format:  `level#. json` (where # is the level number)
+6. Save the exported JSON file with the format: `level#. json` (where # is the level number)
 ---
 
 ### Export Requirements
@@ -49,7 +49,7 @@ For each completed level:
 ### Submission
 
 Submit your project with:
-- This README. md file
+- This README.md file
 - 10 exported configuration files (`level1.json` through `level10.json`) placed at the repository root
 - All files must be at the root of your repository
 
@@ -59,7 +59,7 @@ Submit your project with:
 ### 🔗 Documentation & Tutorials
 - [excalidraw – Interactive diagram used in this project](https://excalidraw.com/#json=jsMhGSLhpqUunLj6Q-8X_,oOSA4ercGIScPkMz5n0vPA)
 - [YouTube – Concept explanation / tutorial reference](https://www.youtube.com/watch?v=61kRxdZ5p-o&t=1008s) //// [YOUTUBE: SUBNETTING](https://www.youtube.com/watch?v=s_Ntt6eTn94)
-- - [TCP/IP](https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/)
+- [TCP/IP](https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/)
 - [ip ,subnet mask,default gateway](https://www.networkcomputing.com/ip-subnetting/ip-addresses-subnet-masks-and-default-gateways)
 
 
