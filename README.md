@@ -61,6 +61,7 @@ Submit your project with:
 - [YouTube – Concept explanation / tutorial reference](https://www.youtube.com/watch?v=61kRxdZ5p-o&t=1008s) //// [YOUTUBE: SUBNETTING](https://www.youtube.com/watch?v=s_Ntt6eTn94)
 - [TCP/IP](https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/)
 - [ip ,subnet mask,default gateway](https://www.networkcomputing.com/ip-subnetting/ip-addresses-subnet-masks-and-default-gateways)
+- [Switches](https://www.youtube.com/watch?v=OvEu4owdjcg)
 
 
 ### Networking Concepts Studied
@@ -77,6 +78,7 @@ This project explicitly covers and reinforces the following networking concepts:
 - **OSI Model layers**
 - **Private vs public IP ranges**
 - **Point-to-point links**
+- **Switches**
 
 ---
 
