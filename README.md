@@ -4,10 +4,11 @@
 
 ## Description
 
-**NetPractice** is a training project from the 42 curriculum focused on understanding and mastering **computer networking fundamentals**.  
-The goal of this project is to correctly configure network topologies by assigning valid IP addresses, subnet masks, and routes so that all hosts can communicate as expected.
+**NetPractice** is a practical networking exercise designed to help understand and configure small-scale networks. The project focuses on teaching fundamental networking concepts through hands-on practice with TCP/IP addressing. 
 
-Through a series of progressively difficult levels, the project develops a solid understanding of how networks operate at a low level, especially how devices communicate within and across subnets.
+The goal is to solve 10 networking problems of increasing difficulty by correctly configuring network interfaces, routing tables, and IP addresses to ensure proper communication between devices.  Each level presents a different network topology that must be configured to allow all devices to communicate correctly.
+
+This project provides essential knowledge about how networks function at a fundamental level, preparing students for more advanced system administration and networking challenges.
 
 Key objectives include:
 - Understanding IPv4 addressing
@@ -16,42 +17,41 @@ Key objectives include:
 - Network device roles (routers vs switches)
 - Logical network connectivity validation
 
----
+---------------------------------------------------
 
 ## Instructions
 
 ### Running the Training Interface
 
-1. Open the NetPractice interface:
-   - Simply open the provided `index.html` file in a web browser  
-     (Firefox or Chromium-based browsers are recommended).
+1. Download or clone this repository
+2. Open the `index.html` file in a web browser (Chrome, Firefox, Safari, etc.)
+3. The training interface will load with 10 levels
 
-2. Select a level:
-   - The interface contains **10 levels**, each representing a different network topology.
+### How to Use
 
-3. Configure the network:
-   - Assign IP addresses
-   - Set subnet masks
-   - Configure gateways and routes if required
+1. Select a level from the interface (Level 1 through Level 10)
+2. Analyze the network topology presented
+3. Fill in the missing IP addresses, subnet masks, and routing information
+4. Click "Check" to verify your configuration
+5. Once successful, click "Get my config" to export the configuration file
+6. Save the exported JSON file with the format:  `level#. json` (where # is the level number)
+---
 
-4. Validate the configuration:
-   - Use the built-in validation to ensure all nodes can communicate correctly.
+### Export Requirements
+
+For each completed level: 
+- Click the "Get my config" button
+- Save the downloaded JSON file
+- Name it according to the level number:  `level1.json`, `level2.json`, etc.
 
 ---
 
-### Exporting Configurations
+### Submission
 
-- After successfully completing a level, **export the configuration** using the interface.
-- The export generates a configuration file (usually `.json` or similar).
-
----
-
-### Submission Requirements
-
-- **Exactly 10 exported configuration files** must be submitted
-- **One configuration per level**
-- All exported files must be placed **at the root of the Git repository**
-- No subfolders are allowed for submission files
+Submit your project with:
+- This README. md file
+- 10 exported configuration files (`level1.json` through `level10.json`) placed at the repository root
+- All files must be at the root of your repository
 
 ---
 
@@ -82,8 +82,6 @@ This project explicitly covers and reinforces the following networking concepts:
 
 ### References
 
-- RFC 791 – Internet Protocol (IPv4)
-- RFC 950 – Internet Standard Subnetting Procedure
 - Cisco Networking Basics Documentation
 - Cloudflare Learning Center – Networking Fundamentals
 - 42 NetPractice Subject PDF
@@ -96,9 +94,26 @@ AI tools (such as ChatGPT) were used **only for learning and clarification purpo
 - Explaining subnetting logic
 - Clarifying routing behavior
 - Verifying conceptual understanding of networking rules
-- Improving README structure and documentation clarity
 
-All network configurations were **designed and validated manually** by the student.
+---
+
+## Project Structure
+
+```
+netpractice/
+├── README.md
+├── index.html
+├── level1.json
+├── level2.json
+├── level3.json
+├── level4.json
+├── level5.json
+├── level6.json
+├── level7.json
+├── level8.json
+├── level9.json
+└── level10.json
+```
 
 ---
 
@@ -106,7 +121,6 @@ All network configurations were **designed and validated manually** by the stude
 
 - This project is purely educational and does not require real network hardware.
 - All configurations are logical simulations inside the NetPractice interface.
-- A strong understanding of this project is essential for system, backend, and DevOps roles.
 
 ---
 
