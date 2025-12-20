@@ -57,7 +57,7 @@ Submit your project with:
 
 ## Resources
 ### 🔗 Documentation & Tutorials
-- [tldraw – Interactive diagram used in this project](https://www.tldraw.com/f/msyn72LhlnBPJBMyrwpQI?d=v587.578.3652.2119.page)
+- [excalidraw – Interactive diagram used in this project](https://excalidraw.com/#json=jsMhGSLhpqUunLj6Q-8X_,oOSA4ercGIScPkMz5n0vPA)
 - [YouTube – Concept explanation / tutorial reference](https://www.youtube.com/watch?v=61kRxdZ5p-o&t=1008s) //// [YOUTUBE: SUBNETTING](https://www.youtube.com/watch?v=s_Ntt6eTn94)
 - - [TCP/IP](https://www.geeksforgeeks.org/computer-networks/tcp-ip-model/)
 - [ip ,subnet mask,default gateway](https://www.networkcomputing.com/ip-subnetting/ip-addresses-subnet-masks-and-default-gateways)
